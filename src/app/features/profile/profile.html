@@ -1,0 +1,54 @@
+<!-- <div class="profile-container">
+
+  <div class="profile-card">
+
+    <h2 class="title">👤 Employee Profile</h2>
+
+    @if (user()) {
+      <div class="profile-info">
+        @for (item of userDetails(); track item.label) {
+          <div class="info-row">
+            <span class="label">{{ item.label }}</span>
+            <span class="value">{{ item.value }}</span>
+          </div>
+        }
+      </div>
+
+      <button class="logout-btn" (click)="logout()">Logout</button>
+    } @else {
+      <p class="no-data">No user data found.</p>
+    }
+
+  </div>
+
+</div> -->
+<div class="profile-container" *ngIf="user">
+  <div class="profile-card">
+
+    <div class="profile-header">
+      <div class="avatar">
+        {{ user.name.charAt(0) }}
+      </div>
+      <h2>{{ user.name }}</h2>
+      <p class="role">{{ user.role }}</p>
+    </div>
+
+    <div class="profile-details">
+      <div class="detail">
+        <span>Email</span>
+        <p>{{ user.email }}</p>
+      </div>
+
+      <div class="detail">
+        <span>Department</span>
+        <p>{{ user.department }}</p>
+      </div>
+
+      <div class="detail">
+        <span>Employee ID</span>
+        <p>#{{ user.id }}</p>
+      </div>
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,98 @@
+
+/* Main Content */
+.main {
+    flex: 1;
+    background-color: #f4f6f9;
+}
+
+/* Topbar */
+.topbar {
+    background-color: #e0e0e0;
+    padding: 15px;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Card */
+.card {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Title */
+.card h2 {
+    margin-bottom: 15px;
+    color: black;
+}
+
+/* Form inline */
+form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+form input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: left;
+    color: black;
+}
+
+/* Buttons */
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Update Button */
+button[type="submit"] {
+    background-color: #1976d2;
+    color: white;
+}
+
+.cancel {
+    background-color: #6c757d;
+    color: white;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #f1f1f1;
+    padding: 10px;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Edit Button */
+td button:first-child {
+    background-color: #1976d2;
+    color: white;
+}
+
+/* Delete Button */
+td button:last-child {
+    background-color: #e53935;
+    color: white;
+    margin-left: 5px;
+}
+
+/* Hover */
+tr:hover {
+    background-color: #f9f9f9;
+}

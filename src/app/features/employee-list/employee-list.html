@@ -1,0 +1,139 @@
+<!-- <h2>Employee-list</h2>
+
+<div class="table-responsive">
+  <input type="text" placeholder="Search name" (input)="search.set($any($event.target).value)" />
+
+  <button (click)="sortDirection.set('asc')">Sort ASC</button>
+  <button (click)="sortDirection.set('desc')">Sort DESC</button>
+
+  <table border="1">
+    
+    <form [formGroup]="employeeForm" (ngSubmit)="saveEmployee()">
+      <input placeholder="ID" formControlName="id" />
+      <input placeholder="Name" formControlName="name" />
+      <input placeholder="Email" formControlName="email" />
+      <input placeholder="Role" formControlName="role" />
+      <input placeholder="Department" formControlName="department" />
+      <br />
+      <button type="submit">
+        {{ selectedEmployeeId() === null ? 'Add Employee' : 'Update Employee' }}
+      </button>
+      @if (selectedEmployeeId() !== null) {
+        <button type="button" class="cancel" (click)="cancelEdit()">Cancel</button>
+      }
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Department</th>
+          <th>Actions</th>
+        </tr>
+        @for (emp of employee(); track emp.id) {
+          <tr>
+            <td>{{ emp.id }}</td>
+            <td>{{ emp.name }}</td>
+            <td>{{ emp.email }}</td>
+            <td>{{ emp.role }}</td>
+            <td>{{ emp.department }}</td>
+            <td>
+              <button (click)="editEmployee(emp)">Edit</button>
+              <button class="delete" (click)="deleteEmployee(emp.id)">Delete</button>
+              
+            </td>
+          </tr>
+        }
+      </thead>
+      <tbody></tbody>
+    </table>
+  </table>
+
+   <div class="pagination">
+<button (click)="updateSearch( '')" [disabled]="page() === 1">Prev</button>
+              <button (click)="updateSearch('')" [disabled]="page() === 1">Next</button>
+              </div> -->
+
+<h2>Employee List</h2>
+
+<div class="table-responsive">
+  <!-- Search -->
+  <input type="text" placeholder="Search name" (input)="updateSearch($any($event.target).value)" />
+
+  <!-- Sorting
+  <button (click)="sortDirection.set('asc')">Sort ASC</button>
+  <button (click)="sortDirection.set('desc')">Sort DESC</button> -->
+
+  <br /><br />
+
+  <!-- Employee Form -->
+  <form [formGroup]="employeeForm" (ngSubmit)="saveEmployee()">
+    <input placeholder="Id" formControlName="id" />
+    <input placeholder="Name" formControlName="name" />
+    <input placeholder="Email" formControlName="email" />
+    <input placeholder="Role" formControlName="role" />
+    <input placeholder="Department" formControlName="department" />
+
+    <button type="submit">
+      {{ selectedEmployeeId() === null ? 'Add Employee' : 'Update Employee' }}
+    </button>
+
+    @if (selectedEmployeeId() !== null) {
+      <button type="button" (click)="cancelEdit()">Cancel</button>
+    }
+  </form>
+
+  <br />
+
+  <!-- Table -->
+   <div>
+
+{{ employee().length > 0 ? '' : 'Data Not Found' }}
+
+</div>
+
+<table border="1" *ngIf="employee().length > 0">
+    <thead>
+      <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Department</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    
+
+    <tbody>
+      @for (emp of paginatedEmployees(); track emp.id) {
+        <tr>
+          <td>{{ emp.id }}</td>
+          <td>{{ emp.name | titlecase}}</td>
+          <td>{{ emp.email }}</td>
+          <td>{{ emp.role |titlecase }}</td>
+          <td>{{ emp.department }}</td>
+
+          <td>
+            
+            <button (click)="editEmployee(emp)">Edit</button>
+            <button (click)="deleteEmployee(emp.id)">Delete</button>
+          </td>
+        </tr>
+      }
+
+    </tbody>
+  </table>
+
+   
+  <br />
+
+  <!-- Pagination -->
+<!-- 
+  <button (click)="page.update(p => p-1)" [disabled]="page() === 1">Prev</button>
+
+  <button (click)="page.update(p => p+1)">Next</button> -->
+</div>

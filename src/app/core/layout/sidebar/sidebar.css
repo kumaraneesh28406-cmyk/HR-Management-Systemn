@@ -1,0 +1,27 @@
+.sidebar{
+    width: 200px;
+    height: 100vh;
+    background-color: #333;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+.sidebar h2{
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+.sidebar a{
+    color: #fff;
+    text-decoration: none;
+    margin: 10px 0;
+    font-size: 16px;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 4px;
+}
+.sidebar a:hover{
+    background-color: #555;
+}

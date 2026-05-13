@@ -1,0 +1,57 @@
+.profile-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.profile-card {
+  width: 350px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.profile-header {
+  background: linear-gradient(135deg, #4e73df, #224abe);
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  background: #fff;
+  color: #224abe;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.role {
+  opacity: 0.9;
+}
+
+.profile-details {
+  padding: 20px;
+}
+
+.detail {
+  margin-bottom: 15px;
+}
+
+.detail span {
+  font-size: 12px;
+  color: #888;
+}
+
+.detail p {
+  margin: 5px 0 0;
+  font-weight: 600;
+}

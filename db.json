@@ -1,0 +1,100 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Munish chandel",
+      "role": "Tester",
+      "department": "QA",
+      "email": "kumaraneesh28406@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Aneesh Kumar",
+      "role": "Employee",
+      "department": "IT",
+      "email": "kumaraneesh28406@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Rohit",
+      "role": "Employee",
+      "department": "IT",
+      "email": "kumaraneesh28406@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Rohit Chandel",
+      "role": " Manger Employee",
+      "department": "HR",
+      "email": "kumaraneesh28406@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "kumar12",
+      "role": "QA",
+      "department": "IT",
+      "email": "kumaraneesh28406@gmail.com"
+    }
+  ],
+  "departments": [
+    {
+      "id": "1",
+      "name": "IT",
+      "manager": "John Doe"
+    },
+    {
+      "id": "2",
+      "name": "HR",
+      "manager": "Jane Smith"
+    }
+  ],
+  "leaves": [
+    {
+      "id": "1",
+      "employeeId": "Aman Kumar",
+      "reason": "Sick leaves",
+      "status": "Approved"
+    },
+    {
+      "id": "3",
+      "employeeId": "Rohit Chandel",
+      "reason": "Personal Leave",
+      "status": "Rejected"
+    },
+    {
+      "id": "4",
+      "employeeId": "Rohit",
+      "reason": "Sick Leave",
+      "status": "Approved"
+    },
+    {
+      "id": "5",
+      "employeeId": "Ram",
+      "reason": "Personal",
+      "status": "Rejected"
+    },
+    {
+      "id": null,
+      "employeeId": null,
+      "reason": null,
+      "status": "Pending"
+    },
+    {
+      "id": "6",
+      "employeeId": "sohan",
+      "reason": "slick",
+      "status": "Approved"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@hr.com",
+      "password": "12345",
+      "name": "HR Admin",
+      "role": "HR Manager",
+      "department": "Human Resource"
+    }
+  ]
+  
+}

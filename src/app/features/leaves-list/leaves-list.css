@@ -1,0 +1,167 @@
+h2{
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+th {
+    background-color: #f2f2f2;
+    color: #000;
+}
+/* Add button */
+.add-leave-btn {
+  background-color: #2d77c7;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-leave-btn:hover {
+  background-color: #1f5ea5;
+}
+
+/* Table */
+.leave-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.leave-table thead {
+  background: #d9d9d9;
+}
+
+.leave-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.leave-table td {
+  padding: 14px 12px;
+  border-top: 1px solid #eee;
+}
+
+/* Buttons */
+.edit-leave-btn {
+  background-color: #2d77c7;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.delete-leave-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit-leave-btn:hover {
+  background-color: #1f5ea5;
+}
+
+.delete-leave-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Status colors */
+.pending {
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.approved {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+/* Action buttons container (optional for spacing) */
+td {
+  white-space: nowrap;
+}
+
+/* Edit button */
+.editLeave {
+  background-color: #2d77c7;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  margin-right: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.editLeave:hover {
+  background-color: #1f5ea5;
+  transform: translateY(-1px);
+}
+
+/* Delete button */
+.deleteLeave {
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.deleteLeave:hover {
+  background-color: #c0392b;
+  transform: translateY(-1px);
+}
+
+.rightBar {
+    padding: 20px;
+}
+
+.ng-valid {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+
+/* Small screen fix */
+@media (max-width: 768px) {
+  .editLeave,
+  .deleteLeave {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+}

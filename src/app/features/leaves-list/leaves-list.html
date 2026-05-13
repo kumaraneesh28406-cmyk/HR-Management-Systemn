@@ -1,0 +1,78 @@
+<div class="rightBar">
+<div class="container mt-4">
+  <h3>Leave Management</h3>
+
+  <!-- Leave Form -->
+  <form [formGroup]="leaveForm" (ngSubmit)="saveLeave()" class="mb-3">
+
+    <input class="form-control mb-5" placeholder="ID" formControlName="id"/>
+
+    <input class="form-control mb-5" placeholder="Employee ID" formControlName="employeeId"/>
+
+    <input class="form-control mb-5" placeholder="Reason" formControlName="reason"/>
+
+    <!-- Status Dropdown in Form -->
+    <select class="form-control mb-2" formControlName="status">
+      <option value="Pending">Pending</option>
+      <option value="Approved">Approved</option>
+      <option value="Rejected">Rejected</option>
+    </select>
+
+    <button class="btn btn-primary me-2" type="submit">
+      {{ selectedLeaveId() === null ? 'Add Leave' : 'Update Leave' }}
+    </button>
+
+    @if (selectedLeaveId() !== null) {
+      <button type="button" class="btn btn-secondary" (click)="cancelEdit()">Cancel</button>
+    }
+
+  </form>
+
+  <!-- Leave Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Employee</th>
+        <th>Reason</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (leave of leaves(); track leave.id) {
+        <tr>
+          <td>{{ leave.id }}</td>
+          <td>{{ leave.employeeId }}</td>
+          <td>{{ leave.reason }}</td>
+
+          <!-- Status Dropdown -->
+          <td>
+            <select class="form-select form-select-sm"
+                    [value]="leave.status"
+                    [ngClass]="{
+                      'pending': leave.status === 'Pending',
+                      'approved': leave.status === 'Approved',
+                      'rejected': leave.status === 'Rejected'
+                    }"
+                    (change)="updateStatus(leave, $event)">
+              <option value="Pending">Pending</option>
+              <option value="Approved">Approved</option>
+              <option value="Rejected">Rejected</option>
+            </select>
+          </td>
+
+          <!-- Actions -->
+          <td>
+            <button class="editLeave"
+                    (click)="editLeave(leave)">Edit</button>
+            <button class="deleteLeave"
+                    (click)="deleteLeave(leave.id)">Delete</button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
+</div>
